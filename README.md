@@ -53,7 +53,6 @@ This project uses SQL to uncover patterns in the MoMA dataset, examining the rel
  
 - **SQL Server (T-SQL)** — Querying, data exploration, and modification
 - **Microsoft SQL Server Management Studio** — Database environment
-- **Power BI** — Data visualization
 - **.NET Interactive / Polyglot Notebooks** — Notebook environment for running SQL queries
 
  
